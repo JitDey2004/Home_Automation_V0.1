@@ -1,8 +1,9 @@
-# Home_Automation_V0.1
-
-4-Channel Home Automation with ESP32 PCB This project is a 4-channel home automation system based on the ESP32, designed to control electrical appliances via Wi-Fi, MQTT, or a mobile app. The custom PCB integrates relays, optoisolated inputs, and an efficient power supply for reliable operation.
+4-Channel Home Automation with ESP32 PCB
+This project is a 4-channel home automation system based on the ESP32, designed to control electrical appliances via Wi-Fi, 
+MQTT, or a mobile app. The custom PCB integrates relays, optoisolated inputs, and an efficient power supply for reliable operation.
 
 Features
+
 
 ✔ ESP32-based Wi-Fi control (supports web server & MQTT).
 
@@ -40,4 +41,4 @@ Proper relay isolation from low-voltage ESP32
 
 Wide power traces for relay switching
 
-It is open source design by Jit Dey 
+It is open source design by Md Ammar Maniyar for @ampnics
